@@ -1,0 +1,10 @@
+{
+  "name": "Git Guide — Интерактивный справочник для Junior-разработчиков",
+  "description": "Интерактивный справочник по Git с базой знаний сценариев использования для начинающих.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
